@@ -21,7 +21,7 @@ This approach aims to leverage the strengths of code as an action: it can carry 
 
 ### Project Goals 🎯
 
-The primary objective of this project is to unlock the potential of a language learning model (LLM) to generate, execute, debug code, and answer relevant queries. The overarching goal is to create a system that records and reuses this process, enhancing the model's overall performance.
+The primary objective of this project is to unlock the potential of a language learning model (LLM) to `generate`, `execute`, `debug` code, and `answer` relevant queries. The overarching goal is to create a system that records and reuses this process, enhancing the model's overall performance.
 
 Consider a scenario where a user asks, "Give me the Amazon URL for the book that won the last Booker Prize." This task involves two main steps:
 
@@ -32,7 +32,7 @@ If our LLM has already performed numerous tasks similar to the first step and ha
 
 As we accumulate more of these reusable, abstracted codes, we can combine them to perform more complex tasks. This not only boosts the LLM's performance but also expands its capabilities. 🚀
 
-The ultimate vision for this project aligns with the web version of `[Voyager](https://github.com/MineDojo/Voyager)`. 🌐
+The ultimate vision for this project aligns with the web version of [Voyager](https://github.com/MineDojo/Voyager). 🌐
 
 Here's a high-level overview of the project's workflow:
 
