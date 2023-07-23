@@ -5,8 +5,6 @@ While innovative, projects like [ReAct](https://openreview.net/forum?id=WE_vluYU
 
 
 
-***
-
 ## 🚀 Efficient Language Model Augmentation 
 
 Our approach leverages the vast possibilities offered by coding. We distinguish between two types of tasks:
