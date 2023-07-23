@@ -44,8 +44,8 @@ Here's a high-level overview of the project's workflow:
 
 Over time, the LLM becomes more efficient and versatile, able to handle a wider range of tasks and queries. This process of continual improvement and learning characterizes our project's goal. 📈
 
-But, if we already experienced (1.acessing to wikipedia or search engine ) for so many times. and have abstracted code for reuse. Then, we don't need to create (1) and debug process. just (1) to get info. And if this kind of abstacted code are piled up then we can combine those codes to do more higher level task. 
+But, if we already **_experienced_** (1.acessing to wikipedia or search engine ) for so many times. and have abstracted code for reuse. Then, we don't need to create (1) and debug process. just (1) to get info. And if this kind of abstacted code are piled up then we can combine those codes to do more higher level task. 
 
-This will boost LLM performance. 
+**This will boost LLM performance**. 
 
 So, What I want to do is exactly same with web version of `[Voyager](https://github.com/MineDojo/Voyager)`
