@@ -8,7 +8,7 @@ While research papers like [ReAct](https://openreview.net/forum?id=WE_vluYUL-X) 
 However, coding introduces a plethora of possibilities. It can 
 enable internet access, extract information, draw intricate plots, solve matrix multiplications, and much more. The primary concept behind embedding these functionalities involves distinguishing between tasks 
 
-> that can be controlled (like accessing the internet or performing iterative computations) 
-> and tasks that cannot (those requiring reasoning or a strong language prior).
+* that can be controlled (like accessing the internet or performing iterative computations) 
+* and tasks that cannot (those requiring reasoning or a strong language prior).
 
 This approach aims to leverage the strengths of code as an action: it can carry out a wide range of tasks and provide a powerful tool for extending the capabilities of language models. This makes it an efficient and suitable method for augmenting language models.
