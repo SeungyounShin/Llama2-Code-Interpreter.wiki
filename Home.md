@@ -16,7 +16,7 @@ By focusing on this distinction, we can extend language model capabilities effic
 
 
 
-## Project Goals 🎯
+## 🎯 Project Goals 
 The project aims to empower a language learning model (LLM) to `generate`, `execute`, `debug` code, and `answer` queries. The key goal is to record and reuse this process for better performance.
 
 Consider a user request:
