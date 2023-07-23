@@ -3,7 +3,9 @@
 ## Introduction
 While innovative, projects like [ReAct](https://openreview.net/forum?id=WE_vluYUL-X) have limitations. Accessing information from platforms like Wikipedia can be time-consuming and inefficient due to the need to create a 'Wikipedia environment.' 
 
----
+
+
+***
 
 ## 🚀 Efficient Language Model Augmentation 
 
@@ -14,7 +16,7 @@ Our approach leverages the vast possibilities offered by coding. We distinguish 
 
 By focusing on this distinction, we can extend language model capabilities efficiently and effectively, making the most of code as an action in our language learning model.
 
----
+
 
 ## Project Goals 🎯
 The project aims to empower a language learning model (LLM) to `generate`, `execute`, `debug` code, and `answer` queries. The key goal is to record and reuse this process for better performance.
