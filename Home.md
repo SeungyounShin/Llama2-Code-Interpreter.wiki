@@ -36,13 +36,13 @@ The ultimate vision for this project aligns with the web version of [Voyager](ht
 
 Here's a high-level overview of the project's workflow:
 
-- **Step 1**: User makes a request. 🗣️
-- **Step 2**: LLM generates code to execute the request. 💻
-- **Step 3**: The code is executed, and any necessary debugging is performed. 🐞
-- **Step 4**: LLM answers the user's query based on the results. 📚
-- **Step 5**: The process is recorded and abstracted for future use. 🔄
+- **Step 1**: User makes a request. 
+- **Step 2**: LLM generates code to execute the request. 
+- **Step 3**: The code is executed, and any necessary debugging is performed. 
+- **Step 4**: LLM answers the user's query based on the results. 
+- **Step 5**: The process is recorded and abstracted for future use. 
 
-Over time, the LLM becomes more efficient and versatile, able to handle a wider range of tasks and queries. This process of continual improvement and learning characterizes our project's goal. 📈
+Over time, the LLM becomes more efficient and versatile, able to handle a wider range of tasks and queries. This process of continual improvement and learning characterizes our project's goal. 
 
 But, if we already **_experienced_** (1.acessing to wikipedia or search engine ) for so many times. and have abstracted code for reuse. Then, we don't need to create (1) and debug process. just (1) to get info. And if this kind of abstacted code are piled up then we can combine those codes to do more higher level task. 
 
