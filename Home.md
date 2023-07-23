@@ -1,4 +1,4 @@
-# 'Code' as Action 
+# `Code` as Action 
 
 ### Introduction
 While research papers like [ReAct](https://openreview.net/forum?id=WE_vluYUL-X) provide innovative concepts, they do come with limitations. For instance, if we desire to extract information from Wikipedia, we would first have to create a '`Wikipedia environment.`' This process would involve linking numerous APIs and websites to the language learning model (LLM), which can be time-consuming and inefficient. 
