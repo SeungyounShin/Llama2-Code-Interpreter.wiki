@@ -12,7 +12,7 @@ Our approach leverages the vast possibilities offered by coding. We distinguish 
 - **Controllable Tasks** 🔧: These include actions like accessing the internet or performing computations.
 - **Non-Controllable Tasks** 🧩: These are tasks requiring reasoning or strong language priors.
 
-By focusing on this distinction, we can extend language model capabilities efficiently and effectively, making the most of code as an action in our language learning model.
+By focusing on this distinction, we can extend language model capabilities efficiently and effectively, making the most of code as an action in our language model.
 
 
 
